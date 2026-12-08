@@ -1,8 +1,8 @@
-# TabJEV
+# TableJEV
 
 **Evaluating and Adapting Typed-Decision Models for Tabular Classification**
 
-TabJEV accompanies our technical report on evaluating and adapting typed-decision models for tabular classification. We study 12 datasets, comparing zero-shot model performance with general-purpose and table-specialized LLMs, as well as dataset-trained tree models. Our experiments examine model scale, input format, in-context demonstrations, reasoning mode, and supervised fine-tuning (SFT).
+TableJEV accompanies our technical report on evaluating and adapting typed-decision models for tabular classification. We study 12 datasets, comparing zero-shot model performance with general-purpose and table-specialized LLMs, as well as dataset-trained tree models. Our experiments examine model scale, input format, in-context demonstrations, reasoning mode, and supervised fine-tuning (SFT).
 
 ## Key Findings
 
@@ -16,6 +16,6 @@ TabJEV accompanies our technical report on evaluating and adapting typed-decisio
 | --- | --- |
 | Data Aug SFT dataset | Pending internal review |
 | Training and evaluation code | Pending internal review |
-| TabJEV-SFT checkpoint | Pending internal review |
+| TableJEV-SFT checkpoint | Pending internal review |
 
 Due to company privacy requirements, these artifacts will be released after completing the required internal review. Links to approved resources will be added to this repository when they become available.
